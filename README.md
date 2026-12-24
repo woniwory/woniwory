@@ -46,6 +46,11 @@
   [[Paper]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003119133) [[DOI]](https://doi.org/10.29056/jsav.2024.09.03)
   > An Android malware detection technique that mitigates concept drift by grouping apps with K-means clustering and training a classifier per cluster on API call features. With random forest, it improved F1 by 20.1%p and AUT by 20.4%p over a conventional random forest model.
 
+- **Analysis of Changes in Characteristics of Android Apps Using System Calls** (시스템 콜을 이용한 안드로이드 앱의 특성 변화 분석)
+  *Korea Computer Congress (KCC 2024)*, KIISE, pp. 1372-1374, 2024
+  [[Paper]](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11862185)
+  > An analysis of how Android app characteristics change over time, using system calls collected as dynamic features from AndroZoo apps, and how that change affects malware detection.
+
 ---
 
 ## 💡 Patent
