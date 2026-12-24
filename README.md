@@ -38,6 +38,13 @@
 
 ---
 
+## 💡 Patent
+- **모바일 장치에서 발생한 이벤트 데이터를 수집하고 저장하는 장치 및 방법** (Apparatus and Method for Collecting and Storing Event Data Generated on a Mobile Device)
+  Korean patent application No. 10-2025-0067605, filed 2025.05.23 · Co-inventor
+  Applicant: 단국대학교 산학협력단 (Dankook University)
+
+---
+
 ## 🚀 Service
 
 ### <a href="https://prebid.co.kr"><img src="./assets/prebid-logo.svg" width="28" height="28" align="texttop" alt="프리비드 로고"/></a> [Prebid : 프리비드](https://prebid.co.kr)
