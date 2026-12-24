@@ -35,12 +35,14 @@
 
 ## 📌 Experience
 
-### 🔎 DKU CSOS Lab · Undergraduate Researcher `2024.02 ~ Present`
-- Research on **Android digital forensics** and **ML-based Android malware detection**
-- Published **AEGIS** (SCIE)
+
 
 ### ⚡ ROKA AMSC CERT `2022.05 ~ 2023.11`
 - Information security operations and **security monitoring**
+
+### 🔎 DKU CSOS Lab · Undergraduate Researcher `2024.02 ~ 2025.06`
+- Research on **Android digital forensics** and **ML-based Android malware detection**
+- Published **AEGIS** (SCIE)
 ---
 
 
