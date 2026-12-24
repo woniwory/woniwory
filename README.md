@@ -31,6 +31,11 @@
   [[Paper]](https://www.sciencedirect.com/science/article/abs/pii/S2666281726001332)
   > A consent-based proactive forensic monitoring framework that preserves Android logs against tampering by cross-validating device timestamps with server-side ingress timestamps, and estimates offline timestamps when no network is available. Evaluated on Samsung devices running Android 12–14 under attacker-driven, malicious-app-driven, and offline scenarios.
 
+- **Enhancing Sustainability of an Android Malware Detection Technique using K-means Clustering** (K-평균 클러스터링 기반 안드로이드 악성 앱 탐지 기법의 지속가능성 개선)
+  *Journal of Software Forensics* (KCI), Vol. 20, No. 3, pp. 21-32, 2024
+  [[Paper]](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003119133) [[DOI]](https://doi.org/10.29056/jsav.2024.09.03)
+  > An Android malware detection technique that mitigates concept drift by grouping apps with K-means clustering and training a classifier per cluster on API call features. With random forest, it improved F1 by 20.1%p and AUT by 20.4%p over a conventional random forest model.
+
 ---
 
 ## 🚀 Service
@@ -40,7 +45,7 @@
 > 나라장터 SW 공고를 찾는 데서 끝나지 않고, 지난 수행사·경쟁사·낙찰률·요구사항까지 정리해 **"들어갈 사업"을 고르고 제안을 준비**하게 돕는 서비스
 
 <p align="center">
-  <a href="https://prebid.co.kr"><img src="./assets/prebid-main.png" width="85%" alt="프리비드 메인 화면"/></a>
+  <a href="https://prebid.co.kr"><img src="./assets/prebid-ai.png" width="100%" alt="프리비드 AI가 이번 주 마감하는 5억 이상 유지관리 사업을 답하는 화면"/></a>
 </p>
 
 #### 🤔 왜 만들었나
@@ -50,25 +55,16 @@
 #### ⏳ 공고보다 먼저: 4단계 영업 타임라인
 **재발주 예측**(몇 달 전) → **발주계획**(몇 달 전) → **사전규격**(약 2주 전) → **입찰공고**(지금)
 
-| 🔮 재발주 예측 | 🗓️ 발주계획 |
-|:---:|:---:|
-| <img src="./assets/prebid-forecast.png" width="100%" alt="재발주 예측"/> | <img src="./assets/prebid-plans.png" width="100%" alt="발주계획"/> |
-| 작년 이맘때 나왔는데 **올해 아직 안 나온** 유지보수·운영 사업을<br/>예상 시기순으로 보여줘 사전규격보다 먼저 영업 | 기관이 미리 올린 **연간 발주계획**을<br/>진행 단계(사전규격·공고됨)와 함께 추적 |
-
-| ⏰ 사전규격 | 📄 공고 상세 분석 |
-|:---:|:---:|
-| <img src="./assets/prebid-prebid.png" width="100%" alt="사전규격"/> | <img src="./assets/prebid-bid.png" width="100%" alt="공고 상세"/> |
-| 본공고 1~3주 전 공개되는 사전규격을 **의견마감 임박순**으로,<br/>작년 수행사·예산 변화와 함께 표시 | 경쟁 강도·준비 부담·참여 조건 요약, **요구사항 대응표(RTM) 엑셀**,<br/>평가표·목차 뼈대, 예상 낙찰가 |
+- 🔮 **재발주 예측:** 작년 이맘때 나왔는데 **올해 아직 안 나온** 유지보수·운영 사업을 예상 시기순으로 보여줘 사전규격보다 먼저 영업
+- 🗓️ **발주계획:** 기관이 미리 올린 **연간 발주계획**을 진행 단계(사전규격·공고됨)와 함께 추적
+- ⏰ **사전규격:** 본공고 1~3주 전 공개되는 사전규격을 **의견마감 임박순**으로, 작년 수행사·예산 변화와 함께 표시
+- 📄 **공고 상세 분석:** 경쟁 강도·준비 부담·참여 조건 요약, **요구사항 대응표(RTM) 엑셀**, 평가표·목차 뼈대, 예상 낙찰가
 
 #### ✨ 그 밖의 기능
 - 🏢 **경쟁사 조회:** 회사 이름만 넣으면 지난 낙찰에서 맞붙은 업체와 기관별 낙찰률 확인
 - 🤖 **프리비드 AI:** 공고를 보며 지난 수행사·낙찰 금액·경쟁사를 대화로 질문, "알림 걸어 줘"·"대응표 만들어 줘"도 말로 처리
 - 🔔 **맞춤 알림 & 마감 리마인더:** 조건에 맞는 공고, 정정·취소·개찰 결과, 마감 D-5·D-3·D-1 알림
 - 💳 **요금제:** 무료(검색·하루 1회 요약 알림) / PRO 월 33,000원
-
-<p align="center">
-  <img src="./assets/prebid-pricing.png" width="70%" alt="요금제"/>
-</p>
 
 ---
 
