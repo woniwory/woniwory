@@ -35,7 +35,7 @@
 
 ## 🚀 Service
 
-### <a href="https://prebid.co.kr"><img src="./assets/prebid-logo.svg" width="32" height="32" align="absmiddle" alt="프리비드 로고"/></a> [Prebid : 프리비드](https://prebid.co.kr)
+### <a href="https://prebid.co.kr"><img src="./assets/prebid-logo.svg" width="28" height="28" align="texttop" alt="프리비드 로고"/></a> [Prebid : 프리비드](https://prebid.co.kr)
 > **공공 SW·IT 사업 제안 준비 도구**<br/>
 > 나라장터 SW 공고를 찾는 데서 끝나지 않고, 지난 수행사·경쟁사·낙찰률·요구사항까지 정리해 **"들어갈 사업"을 고르고 제안을 준비**하게 돕는 서비스
 
