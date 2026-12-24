@@ -3,7 +3,7 @@
 # Hi there, I'm Sungwon Jeong (정성원) 👋
 ### 💻 Full-Stack Developer
 ### 🛡️ Security Researcher · Digital Forensics · Android Security · AI Security
-**Dankook University, Software 💻**
+**Dankook University, Software**
 
 </div>
 
