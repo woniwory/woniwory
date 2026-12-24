@@ -5,8 +5,6 @@
 ### 💻 Full-Stack Developer
 **Dankook University, Software 💻**
 
-
-
 </div>
 
 ---
@@ -15,6 +13,15 @@
 - 🔐 Researching **Android security, digital forensics, and AI security**
 - 📄 SCI journal paper: **AEGIS**, an anti-forensics resilient log preservation framework for Android
 - 🎖️ Former **CERT** member at ROKA AMSC (InfoSec & security monitoring)
+
+## 🛠️ Tech Stack
+
+| 구분 | 기술 |
+|---|---|
+| **FE** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Vanilla JS](https://img.shields.io/badge/Vanilla_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **BE** | ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **DB** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white) |
+| **Infra** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 ---
 
@@ -29,13 +36,43 @@
 ## 🚀 Service
 
 ### 📡 [Prebid : 프리비드](https://prebid.co.kr)
+> **공공 SW·IT 사업 제안 준비 도구**<br/>
+> 나라장터 SW 공고를 찾는 데서 끝나지 않고, 지난 수행사·경쟁사·낙찰률·요구사항까지 정리해 **"들어갈 사업"을 고르고 제안을 준비**하게 돕는 서비스
 
+<p align="center">
+  <a href="https://prebid.co.kr"><img src="./assets/prebid-main.png" width="85%" alt="프리비드 메인 화면"/></a>
+</p>
+
+#### 🤔 왜 만들었나
+공공 SW 입찰을 준비하려면 공고문을 받고, 작년 수행사를 찾고, 기관 낙찰률을 뒤지는 일을 매번 손으로 해야 합니다.
+게다가 나라장터에는 공사·장비·설비 입찰이 섞여 있어 SW 공고를 고르는 것부터 쉽지 않습니다. 프리비드는 이 과정을 대신합니다.
+
+#### ⏳ 공고보다 먼저: 4단계 영업 타임라인
+**재발주 예측**(몇 달 전) → **발주계획**(몇 달 전) → **사전규격**(약 2주 전) → **입찰공고**(지금)
+
+| 🔮 재발주 예측 | 🗓️ 발주계획 |
+|:---:|:---:|
+| <img src="./assets/prebid-forecast.png" width="100%" alt="재발주 예측"/> | <img src="./assets/prebid-plans.png" width="100%" alt="발주계획"/> |
+| 작년 이맘때 나왔는데 **올해 아직 안 나온** 유지보수·운영 사업을<br/>예상 시기순으로 보여줘 사전규격보다 먼저 영업 | 기관이 미리 올린 **연간 발주계획**을<br/>진행 단계(사전규격·공고됨)와 함께 추적 |
+
+| ⏰ 사전규격 | 📄 공고 상세 분석 |
+|:---:|:---:|
+| <img src="./assets/prebid-prebid.png" width="100%" alt="사전규격"/> | <img src="./assets/prebid-bid.png" width="100%" alt="공고 상세"/> |
+| 본공고 1~3주 전 공개되는 사전규격을 **의견마감 임박순**으로,<br/>작년 수행사·예산 변화와 함께 표시 | 경쟁 강도·준비 부담·참여 조건 요약, **요구사항 대응표(RTM) 엑셀**,<br/>평가표·목차 뼈대, 예상 낙찰가 |
+
+#### ✨ 그 밖의 기능
+- 🏢 **경쟁사 조회:** 회사 이름만 넣으면 지난 낙찰에서 맞붙은 업체와 기관별 낙찰률 확인
+- 🤖 **프리비드 AI:** 공고를 보며 지난 수행사·낙찰 금액·경쟁사를 대화로 질문, "알림 걸어 줘"·"대응표 만들어 줘"도 말로 처리
+- 🔔 **맞춤 알림 & 마감 리마인더:** 조건에 맞는 공고, 정정·취소·개찰 결과, 마감 D-5·D-3·D-1 알림
+- 💳 **요금제:** 무료(검색·하루 1회 요약 알림) / PRO 월 33,000원
+
+<p align="center">
+  <img src="./assets/prebid-pricing.png" width="70%" alt="요금제"/>
+</p>
 
 ---
 
 ## 📌 Experience
-
-
 
 ### ⚡ ROKA AMSC CERT `2022.05 ~ 2023.11`
 - Information security operations and **security monitoring**
@@ -43,8 +80,3 @@
 ### 🔎 DKU CSOS Lab · Undergraduate Researcher `2024.02 ~ 2025.06`
 - Research on **Android digital forensics** and **ML-based Android malware detection**
 - Published **AEGIS** (SCIE)
----
-
-
-
-</div>
