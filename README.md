@@ -1,8 +1,8 @@
 <div align="center">
 
 # Hi there, I'm Sungwon Jeong (정성원) 👋
-### 🛡️ Security Researcher · Digital Forensics · Android Security · AI Security
 ### 💻 Full-Stack Developer
+### 🛡️ Security Researcher · Digital Forensics · Android Security · AI Security
 **Dankook University, Software 💻**
 
 </div>
