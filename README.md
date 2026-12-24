@@ -18,7 +18,7 @@
 - Research on **Android digital forensics** and **ML-based Android malware detection**
 - Published **AEGIS** (SCI)
 
-### 🚨 재난안전 AI 데이터 구축 사업 · 행정안전부 `2026.06 ~ 2027.01`
+### 🚨 행정안전부 재난안전 AI 데이터 구축 사업 참여 `2026.06 ~ 2027.01`
 - Participated in the **Disaster & Safety AI Data** project of the Ministry of the Interior and Safety (MOIS), a national policy project for data- and AI-driven disaster management
 - [[사업 소개]](https://www.mois.go.kr/frt/bbs/type014/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000003&nttId=122620)
 
